@@ -1,0 +1,50 @@
+{
+  "foods": [
+    {
+      "id": 1001,
+      "name": "Idly",
+      "description": "A traditional South Indian steamed cake made from fermented rice and black lentils.",
+      "price": 30,
+      "category": "Breakfast",
+      "ingredients": ["Rice", "Black Lentils", "Salt", "Water"],
+      "calories": 150,
+      "allergens": ["Gluten"]
+    },
+    {
+      "id": 1002,
+      "name": "Dosa",
+      "description": "A thin, crispy South Indian pancake made from fermented rice and black lentils batter.",
+      "price": 40,
+      "category": "Breakfast",
+      "ingredients": ["Rice", "Black Lentils", "Fenugreek Seeds", "Salt", "Water"],
+      "calories": 200,
+      "allergens": ["Gluten"]
+    },
+    {
+      "id": 1003,
+      "name": "Poori",
+      "description": "A deep-fried South Indian bread made from unleavened wheat flour dough.",
+      "price": 50,
+      "category": "Breakfast",
+      "ingredients": ["Wheat Flour", "Salt", "Water", "Oil"],
+      "calories": 250,
+      "allergens": []
+    },
+    {
+      "id": 1004,
+      "name": "Rice",
+      "description": "A deep-fried South Indian bread made from unleavened wheat flour dough.",
+      "price": 50,
+      "category": "Lunch",
+      "ingredients": ["Wheat Flour", "Salt", "Water", "Oil"],
+      "calories": 250,
+      "allergens": []
+    }
+  ],
+  "reviews": [
+    { "id": 1001, "foodId": 1001, "rating": 4.5, "comment": "Delicious dish!" },
+    { "id": 1002, "foodId": 1001, "rating": 5, "comment": "Absolutely loved it!" },
+    { "id": 1003, "foodId": 1002, "rating": 4, "comment": "Great taste!" },
+    { "id": 1004, "foodId": 1004, "rating": 3.5, "comment": "Not bad, could be better." }
+  ]
+}
